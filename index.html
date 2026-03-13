@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLM Efficiency, Optimization & Adaptation Techniques</title>
+  <meta
+    name="description"
+    content="A seminar-ready visual deck covering LLM efficiency, optimization, adaptation, and safety techniques with practical explanations and real-life examples."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Seminar Deck</p>
+        <h1>LLM Efficiency, Optimization & Adaptation Techniques</h1>
+        <p class="hero-lead">
+          A classroom-ready visual guide to the main ways teams make large language models smaller,
+          faster, cheaper, safer, and easier to adapt in real products.
+        </p>
+
+        <div class="hero-metrics" id="heroMetrics" aria-label="Deck statistics"></div>
+
+        <div class="hero-actions">
+          <a class="hero-jump" href="#overview">Start the seminar</a>
+          <p class="hero-caption">Each technique includes what it is, how to explain it, when to use it, and a real-life example.</p>
+        </div>
+
+        <div class="hero-tags" id="heroTags" aria-label="Seminar coverage"></div>
+      </div>
+
+      <aside class="hero-outline">
+        <p class="section-label">Full taxonomy</p>
+        <div class="tree-shell" id="taxonomyTree"></div>
+      </aside>
+    </header>
+
+    <nav class="section-nav" id="sectionNav" aria-label="Seminar sections"></nav>
+
+    <main class="slide-stack">
+      <section id="overview" class="topic-panel overview-panel">
+        <div class="section-heading">
+          <div class="section-heading-main">
+            <span class="topic-index">00</span>
+            <div>
+              <p class="eyebrow">Seminar map</p>
+              <h2>The complete learning path</h2>
+            </div>
+          </div>
+          <p class="section-note">Start from the problem: deployment cost, adaptation cost, serving latency, or safety and knowledge control.</p>
+        </div>
+
+        <div class="overview-grid" id="overviewGrid"></div>
+      </section>
+
+      <div id="topicSlides"></div>
+
+      <section id="summary" class="topic-panel summary-panel">
+        <div class="section-heading">
+          <div class="section-heading-main">
+            <span class="topic-index">09</span>
+            <div>
+              <p class="eyebrow">Seminar close</p>
+              <h2>How to frame the final takeaway</h2>
+            </div>
+          </div>
+          <p class="section-note">Close the class by connecting each real bottleneck to the cheapest technique that solves it well enough.</p>
+        </div>
+
+        <div class="summary-grid" id="summaryGrid"></div>
+        <div class="closing-strip" id="closingStrip"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
